@@ -1,15 +1,14 @@
 import pytesseract
 from pdf2image import convert_from_path
-import utility
-from parser_prescription import PrescriptionParser
-from parser_patient_details import PatientDetailsParser
+from src import utility
+from src.parser_prescription import PrescriptionParser
+from src.parser_patient_details import PatientDetailsParser
 
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-POPULAR_PATH = r'C:\poppler-22.04.0\Library\bin'
+pytesseract.pytesseract.tesseract_cmd = "/usr/bin/tesseract"
+POPULAR_PATH = None  # Use system poppler
 
 
 def extract(filepath, fileformat):
-    # Extract PDF file
     pages = convert_from_path(filepath, poppler_path=POPULAR_PATH)
     document_text = ""
 
