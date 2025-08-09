@@ -1,6 +1,6 @@
 import pytest
 
-from backend.src.parser_patient_details import PatientDetailsParser
+from document_extractor.src.parser_patient_details import PatientDetailsParser
 
 
 @pytest.fixture()

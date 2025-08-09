@@ -1,4 +1,4 @@
-from backend.src.parser_prescription import PrescriptionParser
+from document_extractor.src.parser_prescription import PrescriptionParser
 import pytest
 
 @pytest.fixture()

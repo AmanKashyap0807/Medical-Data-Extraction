@@ -1,0 +1,656 @@
+From 57098594fc728a695f5f9d86d2c0759e71a802cb Mon Sep 17 00:00:00 2001
+From: Aman Kashyap <akashyap_be23@thapar.edu>
+Date: Sat, 9 Aug 2025 09:30:49 +0000
+Subject: [PATCH] Preserve changes from original Codespace into my fork
+
+---
+ backend/__init__.py                           |   1 +
+ backend/__pycache__/__init__.cpython-312.pyc  | Bin 0 -> 152 bytes
+ backend/src/__init__.py                       |   1 +
+ .../src/__pycache__/__init__.cpython-312.pyc  | Bin 0 -> 156 bytes
+ .../parser_patient_details.cpython-312.pyc    | Bin 0 -> 291 bytes
+ .../parser_prescription.cpython-312.pyc       | Bin 0 -> 283 bytes
+ backend/src/parser_patient_details.py         |   3 ++
+ backend/src/parser_prescription.py            |   3 ++
+ document_extractor/__init__.py                |   1 +
+ .../__pycache__/__init__.cpython-312.pyc      | Bin 0 -> 163 bytes
+ document_extractor/src/__init__.py            |   3 ++
+ .../src/__pycache__/__init__.cpython-312.pyc  | Bin 0 -> 167 bytes
+ .../src/__pycache__/extractor.cpython-312.pyc | Bin 0 -> 1561 bytes
+ .../src/__pycache__/main.cpython-312.pyc      | Bin 0 -> 1941 bytes
+ .../parser_generic.cpython-312.pyc            | Bin 0 -> 773 bytes
+ .../parser_patient_details.cpython-312.pyc    | Bin 0 -> 4217 bytes
+ .../parser_prescription.cpython-312.pyc       | Bin 0 -> 2396 bytes
+ .../src/__pycache__/utility.cpython-312.pyc   | Bin 0 -> 946 bytes
+ document_extractor/src/extractor.py           |  11 ++---
+ document_extractor/src/main.py                |  44 ++++++++++--------
+ .../src/parser_patient_details.py             |   2 +-
+ document_extractor/src/parser_prescription.py |   2 +-
+ .../conftest.cpython-312-pytest-8.4.1.pyc     | Bin 0 -> 169 bytes
+ ...etails_parser.cpython-312-pytest-8.4.1.pyc | Bin 0 -> 9701 bytes
+ ...iption_parser.cpython-312-pytest-8.4.1.pyc | Bin 0 -> 16790 bytes
+ document_extractor/tests/conftest.py          |   0
+ .../tests/test_patient_details_parser.py      |   2 +-
+ .../tests/test_prescription_parser.py         |   2 +-
+ 28 files changed, 46 insertions(+), 29 deletions(-)
+ create mode 100644 backend/__init__.py
+ create mode 100644 backend/__pycache__/__init__.cpython-312.pyc
+ create mode 100644 backend/src/__init__.py
+ create mode 100644 backend/src/__pycache__/__init__.cpython-312.pyc
+ create mode 100644 backend/src/__pycache__/parser_patient_details.cpython-312.pyc
+ create mode 100644 backend/src/__pycache__/parser_prescription.cpython-312.pyc
+ create mode 100644 backend/src/parser_patient_details.py
+ create mode 100644 backend/src/parser_prescription.py
+ create mode 100644 document_extractor/__init__.py
+ create mode 100644 document_extractor/__pycache__/__init__.cpython-312.pyc
+ create mode 100644 document_extractor/src/__init__.py
+ create mode 100644 document_extractor/src/__pycache__/__init__.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/extractor.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/main.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/parser_generic.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/parser_patient_details.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/parser_prescription.cpython-312.pyc
+ create mode 100644 document_extractor/src/__pycache__/utility.cpython-312.pyc
+ create mode 100644 document_extractor/tests/__pycache__/conftest.cpython-312-pytest-8.4.1.pyc
+ create mode 100644 document_extractor/tests/__pycache__/test_patient_details_parser.cpython-312-pytest-8.4.1.pyc
+ create mode 100644 document_extractor/tests/__pycache__/test_prescription_parser.cpython-312-pytest-8.4.1.pyc
+ create mode 100644 document_extractor/tests/conftest.py
+
+diff --git a/backend/__init__.py b/backend/__init__.py
+new file mode 100644
+index 0000000..36eca4e
+--- /dev/null
++++ b/backend/__init__.py
+@@ -0,0 +1 @@
++# Makes `backend` a package.
+diff --git a/backend/__pycache__/__init__.cpython-312.pyc b/backend/__pycache__/__init__.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..3c23925d974772f519381f648a1d1495b8cfef0c
+GIT binary patch
+literal 152
+zcmX@j%ge<81ZgbOGh~7EV-N=&d}aZPOlPQM&}8&m$xy@u<b4LI`DLzOo?nz*T#%TY
+zTCDGznv$8En4{~GSdysgT2WGzm|T*XpQoRcn4F!Om!cmZpP83g5+AQuQ2C3)CO1E&
+aG$+-rh!toKBM=vZ7$2D#85xV1fh+*TZX_rG
+
+literal 0
+HcmV?d00001
+
+diff --git a/backend/src/__init__.py b/backend/src/__init__.py
+new file mode 100644
+index 0000000..d24c25d
+--- /dev/null
++++ b/backend/src/__init__.py
+@@ -0,0 +1 @@
++# Makes `backend.src` a package.
+diff --git a/backend/src/__pycache__/__init__.cpython-312.pyc b/backend/src/__pycache__/__init__.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..ee771a8565e1cd479275b7fb7675d7fc545ea31b
+GIT binary patch
+literal 156
+zcmX@j%ge<81gR|3GZcaJV-N=&d}aZPOlPQM&}8&m$xy@u<b4LI`DLwNo?nz*T#%TY
+zTCDGznv$8En4{~GSdysgT2WGzm|T*XpQoRcn4F!Om!e->l&l{gpP83g5+AQuQ2C3)
+eCO1E&G$+-rh!toSBM=vZ7$2D#85xV1fh+)XuO+4c
+
+literal 0
+HcmV?d00001
+
+diff --git a/backend/src/__pycache__/parser_patient_details.cpython-312.pyc b/backend/src/__pycache__/parser_patient_details.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..405f312e6b55e7e3052d40416df29731f73683d2
+GIT binary patch
+literal 291
+zcmX@j%ge<81i{SHGm3%qV-N=hn4pZ$VnD`ph7^Vr#vF!R#wbQch7_iB#weyrW=)ot
+zAVr#tw?qOGOEOdQN?cM)5;Jp(0}_jhQ;Uk2fs%fj%(rw?@{>z*fzt7*6(vQ9$tC$k
+zdc{S_dIex*@dXgQ@hK3^U~RY9<Kq)^a^mAxGJFQv@yk=cJijQrxF9h(wOHRbH6=4S
+zF-O-Wu_RH~6=G&)ex80(VsdtBUWz`@aDD8C>lIY~;;_lhPbtkwwJYKTn#>5q#R5R$
+Y12ZEd<6Q>72i%GmxRe^%i`apJ00sS2r2qf`
+
+literal 0
+HcmV?d00001
+
+diff --git a/backend/src/__pycache__/parser_prescription.cpython-312.pyc b/backend/src/__pycache__/parser_prescription.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..394c09dd4a57390a8a8d2203d4ad99d4bd9d3593
+GIT binary patch
+literal 283
+zcmX@j%ge<81QATrGjf3RV-N=hn4pZ$VnD`ph7^Vr#vF!R#wbQch7_iB#weyrW=)ot
+zAVr#tw}b+UQj3#|G7CyF^Ya1{i;7c=ikN{?ewxg;v{LeuOLJ56O5#&1N{SMbOY)2K
+zii?u<3c$+Z3y^ez_1t2Qk5A0WiH~2&@EK(MFE{=2{G#mQg2d$1VtwD#l+5JB99@^h
+zl0;osh=D*m^^+2lvs3d@^noVpV=-B;pz;@oO>TZlX-=wL5hu`CMj$R001_XV85tSx
+TGI&1VmcPKI(8ylI4ip3cPZUwe
+
+literal 0
+HcmV?d00001
+
+diff --git a/backend/src/parser_patient_details.py b/backend/src/parser_patient_details.py
+new file mode 100644
+index 0000000..fd2a91f
+--- /dev/null
++++ b/backend/src/parser_patient_details.py
+@@ -0,0 +1,3 @@
++from document_extractor.src.parser_patient_details import PatientDetailsParser
++
++__all__ = ["PatientDetailsParser"]
+diff --git a/backend/src/parser_prescription.py b/backend/src/parser_prescription.py
+new file mode 100644
+index 0000000..0aace3e
+--- /dev/null
++++ b/backend/src/parser_prescription.py
+@@ -0,0 +1,3 @@
++from document_extractor.src.parser_prescription import PrescriptionParser
++
++__all__ = ["PrescriptionParser"]
+diff --git a/document_extractor/__init__.py b/document_extractor/__init__.py
+new file mode 100644
+index 0000000..5e02c2d
+--- /dev/null
++++ b/document_extractor/__init__.py
+@@ -0,0 +1 @@
++# Makes `document_extractor` a package.
+diff --git a/document_extractor/__pycache__/__init__.cpython-312.pyc b/document_extractor/__pycache__/__init__.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..450680337163f3615c88d8d82a05d682222cb621
+GIT binary patch
+literal 163
+zcmX@j%ge<81nJDvGc<toV-N=&d}aZPOlPQM&}8&m$xy@u<b4LI`Q@Zvo?nz*T#%TY
+zTCDGznv$8En4{~GSdysgT2WGzm|T*XpQoRapIn-onpYB^3K7dM(vOeN%*!l^kJl@x
+h{Ka9Do1apelWJGQ3N(@th>JmtkIamWj77{q769SMDG&ev
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__init__.py b/document_extractor/src/__init__.py
+new file mode 100644
+index 0000000..15582da
+--- /dev/null
++++ b/document_extractor/src/__init__.py
+@@ -0,0 +1,3 @@
++# Makes `document_extractor.src` a package.
++
++# from .document import Document  # Remove or comment out this line
+diff --git a/document_extractor/src/__pycache__/__init__.cpython-312.pyc b/document_extractor/src/__pycache__/__init__.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..c85b15afba89665d402dd3dff52222e6eead1c31
+GIT binary patch
+literal 167
+zcmX@j%ge<81QIOMGYWz9V-N=&d}aZPOlPQM&}8&m$xy@u<b4LI`Q@fxo?nz*T#%TY
+zTCDGznv$8En4{~GSdysgT2WGzm|T*XpQoRapIn-onpYB^3K7dM(l0Jb){l?R%*!l^
+lkJl@x{Ka9Do1apelWJGQ3N)4xh>JmtkIamWj77{q766{<Duw_6
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/extractor.cpython-312.pyc b/document_extractor/src/__pycache__/extractor.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..854c1f75f54f0846b9151ffa1bd9ff8e580282d1
+GIT binary patch
+literal 1561
+zcmb7EOKclO7@qa6?X}m=QYR(03nf)S#C_OO1XYz*G${!!qM_z>u>z~bGjTTAmu4qz
+zVy%%?Kr*+SND<;5lpd;z14r&$>^M@=#gUNU!p$O_a$;uJ>x3gCdFFr4|Ihz@>tEC9
+zB%o_W+**Dp0PqJ>!bNp|9eqoWEdT-JbWmYuMCXi1CBiY8*Lg#z2)-=nQ6pA~`Epc`
+z8)8MIatwi$!BwXZB@t?nt0ZCkD^QV83W}?f0N_jnAPFX5awif*RnpWlg3>!&pmSh@
+z+u#b)Urc?!z<Fn?miYi-qAX#{P;8YfQ)7IMXu3u=sF*2Z<W#X{6U{QqDs~X2*0Him
+zG-Q%FL{v?80((7ET61vebImLf<j_F1N~(iC{OW8nJpCQrqup!)GUy2a7m#7x6E5t%
+z5rL5gPojP<-P}m{3dpa{(brycBaqKgPeUN_Flt2%rIXVY!pugLNTGct6-p<k8->D?
+z=&*wrjJdHobvJmIgK>Yx=ZGA}yL@=>%9+r1a_$VoM%;~m1ZaMM(K#|2#{8drayHC@
+z377jG{4kuxBd(BSP^N6lwsnMk6g`01NIf2zHR=;|)vO(JNg8wtPfw<RGaMBd09ntz
+zYd%nQ4NlBi)ir~9Cf>2Ip_1u>gc)>Rs(iov$-UVRmGbPzcRgN5CT6gDFVK5!Y*i`n
+zie{)a<Vp6%kOrRY+Z19c4#ApP!wgj~YWswWF*z~6UPV633Zf@2X*yzL^pZ?k@_S(6
+zHRO0{IOt6wXq|Whv(lFY#St8o7kuXkjbJ>aW~dU?VdR(?tm8YShZbISY?XFhT0l^%
+zs`}MA8g_L)$fA@l4T}wKvT(`4)zVNa+8bVcpy5~O^^9N6GrBcFFZJ@{<)0S!Qn#D)
+z2V*Zb7ygVVTW@|@-@Ne1J&?yXKlo<7CG_$a_VZJn{M6Goy7}uZxhLoM<x3s;()O)i
+z&hE)~TEap0rN`tusg>@>fSB3*Y&U+fm%F^Z(9KQn=Vm&&nQrcOYotE{Qu(%!>q{Ux
+z)*heSO-%N(SGGUxW^e3gXFJ*1Zuafw7kx2^`X>tHY?~IHetM;yz11C=X^S&Qv}@pr
+ziejjmsVMb}#o}T}1ZVLybC{w`6>YeL(=?|b;|xnpP{WiDb-)&$jw;~CIF*V4+{)>T
+z0wUy3d;d#G?6V_1q>@rKAZA~nKWx^lsTxR8Jb?jBIYQ}0egt@eg`B6`v3S$4;F^x!
+z!k4Ma{&bxCbnEjR$NdH}hv4-?Fn$QG9fBLbPu^@w`(V5S#`nN$2l8k$^>=KP%lC^w
+kNVV#_eD1lFX^&q2`FvNp+njqYBwDY2{a!x`guGwyUoCE%M*si-
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/main.cpython-312.pyc b/document_extractor/src/__pycache__/main.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..bc3b9e13bac01c877f46d0f4000149bbb7e0bed9
+GIT binary patch
+literal 1941
+zcmbtUU2GFa5Z=8#pZ^_90!c#v^QU4pu?d7ms8!U49|=NGE6M|w%IWZ($r+!|+FRo!
+za-`58B}kP(>H|Tvg2$jx^`%mu`Vjiqm(YNq3ss@*L;GeLDk|EC&Ypd7L|ds+$MVeV
+z&g{2yvorH`G#WxczlE=id`=MhQ7k-C8p^VQ5xRnOq~ijza0XjaMzTnTSaL?jVqYrw
+zEF}YOpp$|><9B5s6L4iP6O@pF=NoXDkP*tadzUn&F3-a~f^^>nwBj8B?+x|+)m&FR
+zZ@?zHf7MEEu5ywdFeE)_#B#D8y5L(uZ86s9;j=ptqU(%!e#dI$x^9H@h#tKan}@6j
+z!f1?)kz~s+Vv&@&|B&Xex8FI;LnlfFThkAj1%t~CZc{6Xx!)LNRLinsFK{|5j(H@3
+zB4C$A?jf;QmrQ&dCCM?aI80+@XZ#>QCrl?n%f+HuJd;YCaEwH{0jTDvZK=AQO)xvr
+z*h}ad(-Ojv07Ka_ip)vfL^Le!fj@dNn6B9LtW(mmhLavPbTg|JdJe#;o`dx`O}m)(
+z&Z-Sqo2DI_O<S5-OqIsCOl_Od7{CSL?+9fQJ&v?3u77_qd}>iXMI*2^9{*dUDK6(k
+zhQflYIY^MkvLX*2iDH|A|MCw|1VfN+kr&n|2!!&heH&-I$IQzfNK;;eqO794SHevL
+zx`sZHCnP4~cd07rWWIsE7flc*GUifVe9KD&nBt>fqUs8Q+XB!A9wLTBvAE}6m8#gY
+zOvr4lx1VqGw5I&07O6^JnbUQw)$`4Fcv@37Ju#}v$I&*_iyT~$Fggjj#puJMqvRy2
+z;BDxCMX~<BM^Ql)RKN36Qo%|2822&5DybZ+T&kQ-M!8%rn>zOi-p9#^G0Fp?T8f$l
+zon@DdB6P<{nVAJ1&f29hVY5%?X$yQc^#kLQ?QprIu@SBqqo%_gu293W&lyQy-D{2T
+zin`aXAS<WKxtu|Tt5Ys8#|J(MK{P77*Sy?wbQ^37lk)|zpV9A=s1`x(T^}E~e&p(r
+zYe(;Qb>HdgUfj?#_wF3~Y~tp`oW0mKFgg4v7@e_Z-&+c9ts(47-N-!(#O?<=?*uw$
+z`>yZ1y6;BrZlLEm0aHy@d^>)Mcg${_3opg{W|U_Nio`DUU+lj$aB*O^=WclCBUm54
+zc=)n)H?sXfI6gW2yj2_&z<)f8{j2xA$o3jRk>sCFAH@E_8~fAv%PoURval%t>cXp$
+z!M$i<&+DMyPWlFS`){ZGLf_lJzngs3O+e=XRTaZPRmX$9yZckS;MZ%uwHaoj#N`p&
+zVekSrWyx0V&%uP$N+uPfj*1?oBDYlZB#**WNv+Hn_xWh2uyzTyPPh=QRN~}}QJ*&g
+z7Ql(asQUsU5K$Sb%KhbYX4a-fPGDNP1J9j8?)$w6ylL5bxnK;?T>vWPiE{;5jbMzw
+zM|+mgp6}3>hba0G1s|gD6D2xjPLju1o^C(iKGQnY^;E)G#mfXqv6`#a6eRhkJI;43
+zhBhwYO;6f4%<lha?Ay9{>TAJkAB5U!1mxp*+pl6R4sWhWpw+e_IWjZ;4SD5(9G)IJ
+XKXjSQzBYGYa_FAi3lAfAx`F=%STe4e
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/parser_generic.cpython-312.pyc b/document_extractor/src/__pycache__/parser_generic.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..e3f9f3d971bba1807e59deba0f1134fc69538b0f
+GIT binary patch
+literal 773
+zcmZWmJ#Q015S_g*e~^n%K#8L?ro19?2NWn05JW>P>T6b;y@fcO@67I5#8HYAE@)_R
+z3l)mO58yvgQGt#IiHa^@M3Dk9vu7&-rkH&*^JeDl?)xxo0@{t=FL&SJ`IUmX`7<!R
+ziC_W=BrJs(9JmjOGls-fu;<Ll=jU7R#I2&(8L`O!MnPAe697k4HocDL1Qf(9f!Imd
+z7-Cm>dsfrM2Cy4XW~n$Bxsg|1-d0IZigYWN4}~^L%lTa55hfkeC3F)wWQV{JRW^cS
+z){R){6>7hToYFHYeWYtxG}PB_pFQY2%k>j85K@`WY|;9bD8%}`{Xz>_^zy8e<Z{?o
+zS;27%<#OFIT6P9j4S%dMrF(K?Fe>Yu_p)BW`N8VHqBrIxdT!G|cLblVww`-08dD5F
+zGV&M9UdqG71V*3(1ji6DT}NPu+txIs^sS16<^T5Cyk*nIBluEZ(3cQ(qZ;YVL|<`U
+zHaYL-$uK3n!1>dmNUMsb&naE8Bg;jxW9+^As@TmFy@(YZlB0Q6h9;rb5ir-#jp2vG
+z{MFL{g2qRG<%7TS9piB7LeR3P>Lxz^Py=TRnF?bfSJPLPwcB^@Zey|<{r9@F`mIX!
+ird~!aJ%?$bJ9QajpP~6P2w3>)%A2*<Yrg=YUG)dpsi>j=
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/parser_patient_details.cpython-312.pyc b/document_extractor/src/__pycache__/parser_patient_details.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..e745202721bc1dede337fecbcfba3b61a34453f3
+GIT binary patch
+literal 4217
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/parser_prescription.cpython-312.pyc b/document_extractor/src/__pycache__/parser_prescription.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..2239e2e830a1475dae53cdf3bdc2aedb8334e396
+GIT binary patch
+literal 2396
+zcma)7O>7fK6rSDn`e*ZJ0;%JWCX+%#HaN~tNf9Zfg}UWOiAxizid5}t>z%~w*lRPp
+z0b-db2M(z?w49QtNZ}ZiO1<{Tv8YJIL<qCxP^s;Kn<1Py_04+iT9k^8v~Pai&(3@A
+zdvAViYLXC)%f6N5mKUKv*rqx}cd?U)#R}4p#--6T(s)fsa~Xb`=MaxhBF%FZX(Hh_
+zg^K*NKs=gvt`8yFqxq&q9ua|vo1Dw_!rn)`sa>x1x@ps0S7kZ0z%6jH{|P&fKVcSR
+z&JIoxO;4!lST=E1r6!>XSIwE+-=Li?*sdUgra28w^BQ**O$!<i)T0SN#RZQn+O20P
+zF%wkJS$fuRt?_l{Jg{bN?F>2Atg3aCs+V#V3aG$sy613pxNBVIDKlaF6-766OHpLr
+z_Lw9+V|y%e*)o|l#xFh_yp*MLW=>5IbI^5fAf{UCz{i&@swUX&2DNNrK0^#k0Y!F}
+zrGq9-4Cb5|D7iXEqPYd?2g~`r|8_50y@?M5%vK;v=&`^3p}(i-@42~u!}GvDumh(k
+zQS%ixOxTIT1}s)k0j27>aK?tlRTK9geEv0j;Wd2EYxp&gY2F*+6q0>$yD_I)It!Yi
+zW{BNV-Km-e@iOf|hG9uJh-pijPKgs~)Ams^qo>p6Es-{ZW3+{lAR`R5ltm4I7?>rN
+zGNY5UCUZ0ZXC?~@rVT)C(aB4`{S_H-IIQf<(?FKc@11x(z82p&w%s{a>fX1$xVE?z
+z{b0NM!&3Oo^{%z9jfU;;p;AZJdUP$i(Yf96ZYi{PW%2srO?^8w^t8bnl*-5(kZ2=V
+zOVs1CmbLwGF(_b;mF^8*^SHBUfktJ#3eS$L_kYOvTzmc-;uXHYr>c#kY8+;$3>Pt1
+zgn~fN)KwC+otH;J&;ntmg;EU1FAd;IjQe9lwdGv#SS;wyDAZ7*@pCcA*6srM%j8o{
+zu1MWfZ8=j=uTZg#@qAMpkTTX6?U$hd31#twqV)lCU}xCkOj?~a^G(Mq2yz6ae22UJ
+z@@wg<en+<krhHqhwsxc^9c<-;mDxG6^b9fSZuk`qG1AU{%2g(x%~N7~W1pToK0a;>
+zfH~VYqZ^u<PE!UVTSybQmT5s3lSK!IcECX;bHphCc5wx8ZrRPQ8%p+@6oB3KWmGGX
+zgi2s3!)!R{rF&qT?|cPzYmjG`HGcpC`0YD<yQkP0D;<3Awp#2yReJlx-N}3B@0>4&
+zzbN&-f0w@(xDzOLOqTYI-sXy-69CzEX}Pf+L>;{k!*Ve!Z^(e~<>p5X;m2>ZucWT0
+zO2Mwxg<??NIP}wzTStD5|8lr^bn3alg+Aw&PyX4``u*W+g;n)_OLr;MwR+)t{$c1q
+zF?3)%ByR=fvVelP>_d$mPDR9JFKfT7{uRZR6eW|@=F@E5s3;fa)pUj9G)&qC4mr->
+zLXL7J8VsS75%!s^1zbhXcutHy^ZG<-r?pw^uShdK`&mZS4MkCp1LR{ApUEZ-JeAR{
+zWCTw{W6}tYXN`f=nOv4ys$t<NixOf*q&T^R&%-+q!Do|MgW$fQp&@x-czAeV1coHB
+ze2(D>mFg;<N~%=NWiP6jp>zz74h|0wjtnueDl+jAY!SoIO`OQiQ!9cEus=C(nz|an
+zv5zDP(yIZR{c2<gXEbSCSJRq`N1})DELAg-REOMp@d!Sr<_N{3IHS*Ea*@yl{0`RC
+z1v4Uj0`Hue#JT}yM)4&==1d%s#x2M40JhXQ_#4hacdaOb7M{scJd870!%9k$TNa>>
+zowASvloc<7E_>{iSz-{XC!BZHNebP^*iE(Pkv*(7pUXiDrn+HOa@q?r|77%q|7ZmT
+z$7lo?tTUOXfRqJ}<9<Vdzfk14cQ4n!6_%ePn9E0zr*S!dUkI1^U2S`oCZ6^psdIH=
+eJJ7#$;*lq?{ML7U-}YVWf8c2=A4HxC@css_ggbly
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/__pycache__/utility.cpython-312.pyc b/document_extractor/src/__pycache__/utility.cpython-312.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..9a33be6d3d0f1f8cafc719bc500ad888c2c49f55
+GIT binary patch
+literal 946
+zcmZWo&ubGw6rSBp(j_*vEwwdm1wjx(iIF0B5#u%uZAzQSCJOCkU3bQ0>n6L*Zfdur
+zkb{4Ky_krC9+mXq(f>gY28GBpH&4A4a*-a?nPd}F`(WO@AK!c5JofG9P$&qf-2VNt
+zQ0D;n$(+9Mp3#}5Mh!p!IRk9<Zf=W*{By7+xLiayX27&Y>jxrIOQ5H7lSXU68RWM6
+zT?bGA9Dm>04)m>mcLg-OYG)AKX8r$@hSzzY8)EBDcNSRT*d&k}>Na{7!MsDh;k{~~
+zAL=)D9$Dd`Fw|@OJYpz2c|Hq$(BJUp-WMuD7DNK+d=K|49uWxtWS1V7g!Gbwuw@#m
+zqnoAUKNNBtXDUQhBuE5pXOW27j*~DA6BE8<5x<JD>XNZUW<4V-ODpo?iY#rC07kaH
+zhsbCuolDBfdMcfiWHO;b)pGP5lq=AD!89P5m6oOZxzxj?l3SIN*;QpldXUYgq_mPC
+zAuqI)N=x!)#76|Zm?yzJMy_IOs)0zTM*|hTsOAy5Xkk-BwvD`i?W6C$O64>eduHON
+zwx!Z^Yy&}^mPeOWM~x<T9jt0>-WW8sauJmr1@&Skj@ej?l^xyC9ruRil5q<okE2J4
+z!<2!2M%$#S3fdD>wfTejH;>;IUKQTiuZxG-Ry5v>#=lM6tFE=DW@>8(YxTYNw>~C5
+zCBE3LjMB^~-=`i`H`>$T*7QPidf|t7>4n`EFSNw#P4Rly2sg!WeX))^Bf`wJYUV@)
+zqjO(<vmHtaB0kJkkoZgGqUB<?Xx&GB0GRz%_%c<e;+>)i%LclOuTYmQyUn)fMBq5?
+Q2n3J7WG67f&2=mO0$KmmMgRZ+
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/src/extractor.py b/document_extractor/src/extractor.py
+index bb75cc2..db84d12 100644
+--- a/document_extractor/src/extractor.py
++++ b/document_extractor/src/extractor.py
+@@ -1,15 +1,14 @@
+ import pytesseract
+ from pdf2image import convert_from_path
+-import utility
+-from parser_prescription import PrescriptionParser
+-from parser_patient_details import PatientDetailsParser
++from src import utility
++from src.parser_prescription import PrescriptionParser
++from src.parser_patient_details import PatientDetailsParser
+ 
+-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+-POPULAR_PATH = r'C:\poppler-22.04.0\Library\bin'
++pytesseract.pytesseract.tesseract_cmd = "/usr/bin/tesseract"
++POPULAR_PATH = None  # Use system poppler
+ 
+ 
+ def extract(filepath, fileformat):
+-    # Extract PDF file
+     pages = convert_from_path(filepath, poppler_path=POPULAR_PATH)
+     document_text = ""
+ 
+diff --git a/document_extractor/src/main.py b/document_extractor/src/main.py
+index 2ba139d..6d67ff5 100644
+--- a/document_extractor/src/main.py
++++ b/document_extractor/src/main.py
+@@ -1,26 +1,32 @@
+-from fastapi import FastAPI,Form,UploadFile,File
+-import uvicorn
+-from extractor import extract
+-import uuid
++from fastapi import FastAPI, UploadFile, File, Form
++from src.extractor import extract
++import shutil
+ import os
+-
++import uuid
+ 
+ app = FastAPI()
+ 
++@app.get("/")
++def root():
++    return {"status": "API is running. Use /extract_from_doc to extract data from documents."}
++
+ @app.post("/extract_from_doc")
+-def extract_from_doc(file_format:str=Form(),file:UploadFile=File()):
+-    contents =file.file.read()    # Read The Content In The File
+-    file_path = "../upload/" + str(uuid.uuid4()) + ".pdf"   #universally unique identifier -Gives unique str To Avoid Overriding During Multiple Host Calling Server
+-    with open(file_path,"wb") as f:   # Wb is Write Byte As It Stores In Bytes
+-        f.write(contents)
++async def extract_from_doc(
++    file: UploadFile = File(...),
++    file_format: str = Form(...)
++):
++    # Save the uploaded file to a temporary location
++    temp_filename = f"temp_{uuid.uuid4().hex}_{file.filename}"
++    with open(temp_filename, "wb") as buffer:
++        shutil.copyfileobj(file.file, buffer)
+     try:
+-        data = extract(file_path,file_format)
+-    except Exception as e:
+-        data = {
+-            "error":str(e)
+-        }
+-    if os.path.exists(file_path):
+-        os.remove(file_path)
+-    return data
++        # Call the extract function
++        result = extract(temp_filename, file_format)
++    finally:
++        # Clean up the temp file
++        if os.path.exists(temp_filename):
++            os.remove(temp_filename)
++    return result
++
+ if __name__ == "__main__":
+-    uvicorn.run(app,host="127.0.0.1",port=8000)
+\ No newline at end of file
++    uvicorn.run(app, host="127.0.0.1", port=8000)
+\ No newline at end of file
+diff --git a/document_extractor/src/parser_patient_details.py b/document_extractor/src/parser_patient_details.py
+index fdc3334..6fa7614 100644
+--- a/document_extractor/src/parser_patient_details.py
++++ b/document_extractor/src/parser_patient_details.py
+@@ -1,5 +1,5 @@
+ import re
+-from backend.src.parser_generic import MedicalDocParser
++from .parser_generic import MedicalDocParser
+ 
+ 
+ class PatientDetailsParser(MedicalDocParser):
+diff --git a/document_extractor/src/parser_prescription.py b/document_extractor/src/parser_prescription.py
+index 79233ed..2bfad75 100644
+--- a/document_extractor/src/parser_prescription.py
++++ b/document_extractor/src/parser_prescription.py
+@@ -1,6 +1,6 @@
+ import re
+ 
+-from backend.src.parser_generic import MedicalDocParser
++from .parser_generic import MedicalDocParser
+ 
+ 
+ class PrescriptionParser(MedicalDocParser):
+diff --git a/document_extractor/tests/__pycache__/conftest.cpython-312-pytest-8.4.1.pyc b/document_extractor/tests/__pycache__/conftest.cpython-312-pytest-8.4.1.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..b129d71ad79ecb7884468029724e835fb89e75d2
+GIT binary patch
+literal 169
+zcmX@j%ge<81P#p7GeGoX5P=Rpvj9b=GgLBYGWxA#C}INgK7-W!^3X5OFUl@1NK8&G
+z*7r?K$xKen(RE2INz`?%C@D%zF3HT#(@)7yF3nBND~V5qh~*dQm!uY#6zeDF=cR#I
+kdIgogIBatBQ%ZAE?TT1|1~US2F^KVznURsPh#ANN01neDp8x;=
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/tests/__pycache__/test_patient_details_parser.cpython-312-pytest-8.4.1.pyc b/document_extractor/tests/__pycache__/test_patient_details_parser.cpython-312-pytest-8.4.1.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..fb3ac43214798bb6475ab24c7a84d9d969e98021
+GIT binary patch
+literal 9701
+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
+MaB3yoB3eWDKR|4HBme*a
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/tests/__pycache__/test_prescription_parser.cpython-312-pytest-8.4.1.pyc b/document_extractor/tests/__pycache__/test_prescription_parser.cpython-312-pytest-8.4.1.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..0076eb39eaa63404f1e040123870dacc28c97e70
+GIT binary patch
+literal 16790
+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
+MU|>x?B(f&{4}?*jz5oCK
+
+literal 0
+HcmV?d00001
+
+diff --git a/document_extractor/tests/conftest.py b/document_extractor/tests/conftest.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/document_extractor/tests/test_patient_details_parser.py b/document_extractor/tests/test_patient_details_parser.py
+index 43176fc..822a304 100644
+--- a/document_extractor/tests/test_patient_details_parser.py
++++ b/document_extractor/tests/test_patient_details_parser.py
+@@ -1,6 +1,6 @@
+ import pytest
+ 
+-from backend.src.parser_patient_details import PatientDetailsParser
++from document_extractor.src.parser_patient_details import PatientDetailsParser
+ 
+ 
+ @pytest.fixture()
+diff --git a/document_extractor/tests/test_prescription_parser.py b/document_extractor/tests/test_prescription_parser.py
+index fc400b0..8b50f08 100644
+--- a/document_extractor/tests/test_prescription_parser.py
++++ b/document_extractor/tests/test_prescription_parser.py
+@@ -1,4 +1,4 @@
+-from backend.src.parser_prescription import PrescriptionParser
++from document_extractor.src.parser_prescription import PrescriptionParser
+ import pytest
+ 
+ @pytest.fixture()
+-- 
+2.50.1
+
